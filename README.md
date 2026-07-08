@@ -56,8 +56,8 @@ fruit-image-classification/
 
 1. **Clone the Repository**
    ```bash
-   git clone https://github.com/Nirikshan95/FruitClassifier.git
-   cd FruitClassifier
+   git clone https://github.com/PriyanshuXsingh/Image-Classifier-for-Fruits
+   
    ```
 
 2. **Install Dependencies**
